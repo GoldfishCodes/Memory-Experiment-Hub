@@ -1,0 +1,13 @@
+0000000000000000000000000000000000000000 20d1a35b1db58cd96a860b523125727bd17d3c30 Replit Agent <replit-agent@bots.noreply.replit.com> 1779851299 +0000	commit (initial): Initial commit
+20d1a35b1db58cd96a860b523125727bd17d3c30 c25bc229d758ea5eaf4aeea2487cbf714f3d02ef Replit Agent <replit-agent@bots.noreply.replit.com> 1779953535 +0000	commit: Build a remote psychology experiment for memory research
+c25bc229d758ea5eaf4aeea2487cbf714f3d02ef 05359f537fda2daa3af00d972523894ced8a27b2 Replit Agent <replit-agent@bots.noreply.replit.com> 1779955462 +0000	commit: Update age input to dropdown and add researcher admin panel
+05359f537fda2daa3af00d972523894ced8a27b2 f3589e3d41777a45a95e9ed9e4bd7faf4a02c309 Replit Agent <replit-agent@bots.noreply.replit.com> 1779956181 +0000	commit: Update quiz questions and add admin password protection
+f3589e3d41777a45a95e9ed9e4bd7faf4a02c309 d279be84100a131d2463a0a6eaa88ef32ff53590 Replit Agent <replit-agent@bots.noreply.replit.com> 1779956628 +0000	commit: Save experiment data directly to local storage
+d279be84100a131d2463a0a6eaa88ef32ff53590 ee27c1f8748f4373c13f034782459ab6dcfc7f29 Replit Agent <replit-agent@bots.noreply.replit.com> 1779957089 +0000	commit: Update admin panel to show average scores by age group and change password
+ee27c1f8748f4373c13f034782459ab6dcfc7f29 868ab24d7a12bfef87592522e9c9339a7f177908 Replit Agent <replit-agent@bots.noreply.replit.com> 1779958716 +0000	commit: Published your App
+868ab24d7a12bfef87592522e9c9339a7f177908 7bebfac92f31b9883e2d522777a198b41466ae32 Replit Agent <replit-agent@bots.noreply.replit.com> 1779959024 +0000	commit: Remove study title from welcome screen
+7bebfac92f31b9883e2d522777a198b41466ae32 f6964dc47d7f36ae17cfc56b0bcf01e467b89b40 Replit Agent <replit-agent@bots.noreply.replit.com> 1779959167 +0000	commit: Published your App
+f6964dc47d7f36ae17cfc56b0bcf01e467b89b40 d9ff12528f232b577e6163bddd896006d952d4c9 Replit Agent <replit-agent@bots.noreply.replit.com> 1780024240 +0000	commit: Make participant data visible to researchers across all devices
+d9ff12528f232b577e6163bddd896006d952d4c9 43b6dc9cfa09af1636a52709bdb6c620a98a73ec Replit Agent <replit-agent@bots.noreply.replit.com> 1780024333 +0000	commit: Add live auto-refresh to admin panel with new session notifications
+43b6dc9cfa09af1636a52709bdb6c620a98a73ec 7d447e27c60bee13342ad11625bc364874d2b0f6 Replit Agent <replit-agent@bots.noreply.replit.com> 1780025398 +0000	commit: Improve admin panel stability and user experience
+7d447e27c60bee13342ad11625bc364874d2b0f6 eb71fce881fcf0e921af05edf30f915b4334dd37 Replit Agent <replit-agent@bots.noreply.replit.com> 1780025894 +0000	commit: Published your App

@@ -1,31 +1,17 @@
-kind = "web"
-previewPath = "/"
-title = "Memory Experiment"
+kind = "design"
+previewPath = "/__mockup"
+title = "Canvas"
 version = "1.0.0"
-id = "artifacts/memory-experiment"
-router = "path"
-
-[[integratedSkills]]
-name = "react-vite"
-version = "1.0.0"
+id = "XegfDyZt7HqfW2Bb8Ghoy"
 
 [[services]]
-name = "web"
-paths = [ "/" ]
-localPort = 20052
-
-[services.development]
-run = "pnpm --filter @workspace/memory-experiment run dev"
-
-[services.production]
-build = [ "pnpm", "--filter", "@workspace/memory-experiment", "run", "build" ]
-publicDir = "artifacts/memory-experiment/dist/public"
-serve = "static"
-
-[[services.production.rewrites]]
-from = "/*"
-to = "/index.html"
+localPort = 8081
+name = "Component Preview Server"
+paths = ["/__mockup"]
 
 [services.env]
-PORT = "20052"
-BASE_PATH = "/"
+PORT = "8081"
+BASE_PATH = "/__mockup"
+
+[services.development]
+run = "pnpm --filter @workspace/mockup-sandbox run dev"
