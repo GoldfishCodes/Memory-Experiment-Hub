@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Memory Experiment"
+version = "1.0.0"
+id = "artifacts/memory-experiment"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20052
+
+[services.development]
+run = "pnpm --filter @workspace/memory-experiment run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/memory-experiment", "run", "build" ]
+publicDir = "artifacts/memory-experiment/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20052"
+BASE_PATH = "/"
